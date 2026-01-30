@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background: #020617;
+  align-items: center;
+}
+
+.navbar a {
+  color: #e5e7eb;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.btn-login {
+  background: #2563eb;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #020617, #020617cc),
+              url("../assets/hero.jpg") center/cover;
+  padding: 80px 40px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.badge {
+  background: #1e40af;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.hero p {
+  margin-bottom: 20px;
+  color: #cbd5f5;
+}
+
+.btn-primary {
+  background: #2563eb;
+  padding: 12px 18px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.btn-secondary {
+  border: 1px solid #334155;
+  padding: 12px 18px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 60px 40px;
+}
+
+.card {
+  background: #020617;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #64748b;
+}
+
+.page {
+  padding: 60px 40px;
+}
+
+.page h1 {
+  margin-bottom: 20px;
+}
+
+.list {
+  margin-left: 20px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background: #020617;
+  border: 1px solid #334155;
+  color: white;
+  border-radius: 6px;
+}
+
+.full {
+  width: 100%;
+  margin-top: 10px;
+  display: inline-block;
+  text-align: center;
+}
+
+.admin {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #020617;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  margin: 12px 0;
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
